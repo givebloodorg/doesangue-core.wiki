@@ -161,7 +161,7 @@ curl -X POST \
 
 ```
 
- - **GET**:``/v1/campaigns/``
+ - **GET**:``/v1/campaigns/{id}``
 
  Get the campaign details by id
 
@@ -194,37 +194,6 @@ curl https://doesangueapi.herokuapp.com/v1/campaigns/1
 }
 ```
 
-  - **GET**: ``/v1/campaigns/``
-
- Get the campaign details by id
-
-Params:
-
-
-  - ``id`` - The campign id (type: integer)
-
-  Example:
-
-``` bash
-curl https://doesangueapi.herokuapp.com/v1/campaigns/1
-```
-
-- Output
-
-``` json
-
-  "title": "Test publication",
-  "owner": {
-    "first_name": "Test",
-    "last_name": "User",
-    "username": "testuser"
-  },
-  "dates": {
-    "start_at": "2017-08-29 06:08:39",
-    "finish_at": "2017-12-31 23:59:59"
-  }
-}
-```
   - **POST**: ``/v1/campaigns``
 
  Add a new campaign
